@@ -2,105 +2,169 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8">
-  <title>Curriculum Vitae</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- Font Awesome -->
-  <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-
-  <!-- CSS -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7fc">
+  <meta name="description" content="Curriculum Vitae Aditya Alif Fahresi, mahasiswa D4 Teknik Informatika.">
+  <title>Aditya Alif Fahresi | Curriculum Vitae</title>
   <link rel="stylesheet" href="style/style.css">
+  <script src="script/script.js" defer></script>
 </head>
 
 <body>
-<div class="images-container">
+  <header class="site-header">
+    <nav class="topnav" aria-label="Navigasi utama">
+      <a class="brand" href="#profil">Aditya<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-label="Buka menu navigasi"
+        aria-controls="myLinks" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="myLinks">
+        <a href="#profil">Profil</a>
+        <a href="#pendidikan">Pendidikan</a>
+        <a href="#pengalaman">Pengalaman</a>
+        <a href="#keterampilan">Keterampilan</a>
+        <a href="#bahasa">Bahasa</a>
+      </div>
+      <button class="theme-toggle" type="button" aria-label="Aktifkan mode gelap">
+        <span class="theme-icon" aria-hidden="true">☾</span>
+        <span class="theme-label">Mode gelap</span>
+      </button>
+    </nav>
+  </header>
 
+  <main class="content">
+    <section class="hero section-anchor" id="profil" aria-labelledby="profile-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Curriculum Vitae</p>
+        <h1 id="profile-title">Aditya Alif Fahresi</h1>
+        <p class="hero-role">Mahasiswa D4 Teknik Informatika</p>
+        <p class="hero-description">
+          Mahasiswa yang berdedikasi dan bersemangat mengembangkan keterampilan serta
+          menerapkan ilmu. Terbiasa bekerja dalam tim, aktif berorganisasi, dan memiliki
+          kemampuan komunikasi serta kepemimpinan yang baik.
+        </p>
+        <p class="hero-email"><a href="mailto:adityaaliffahresi26@gmail.com">adityaaliffahresi26@gmail.com</a></p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="mailto:adityaaliffahresi26@gmail.com">Hubungi saya</a>
+          <button class="button button-secondary copy-email" type="button"
+            data-email="adityaaliffahresi26@gmail.com">Salin email</button>
+          <button class="button button-secondary print-button" type="button">Cetak / Simpan PDF</button>
+        </div>
+      </div>
+      <div class="hero-image-wrap">
+        <img src="assets/images/fotoformal.jpeg" alt="Foto formal Aditya Alif Fahresi"
+          class="profile-image" width="300" height="400">
+        <span class="image-accent" aria-hidden="true"></span>
+      </div>
+    </section>
 
-<div class="mobile-container">
+    <section class="resume-section section-anchor" id="pendidikan" aria-labelledby="education-title">
+      <div class="section-heading">
+        <p class="eyebrow">Latar belakang</p>
+        <h2 id="education-title">Pendidikan</h2>
+      </div>
+      <div class="card-grid education-grid">
+        <article class="info-card reveal">
+          <span class="card-date">2025 – Sekarang</span>
+          <h3>D4 Teknik Informatika</h3>
+          <p>Politeknik Negeri Jember</p>
+        </article>
+        <article class="info-card reveal">
+          <span class="card-date">2022 – 2025</span>
+          <h3>SMA Negeri Pakusari</h3>
+          <p>Jurusan Formal</p>
+        </article>
+        <article class="info-card reveal">
+          <span class="card-date">2019 – 2022</span>
+          <h3>MTSS Akbar</h3>
+          <p>Pendidikan menengah pertama</p>
+        </article>
+      </div>
+    </section>
 
-  <!-- Navigation -->
-  <div class="topnav">
-    <a href="#profil" class="active">Curriculum Vitae</a>
+    <section class="resume-section section-anchor" id="pengalaman" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <p class="eyebrow">Perjalanan dan kontribusi</p>
+        <h2 id="experience-title">Pengalaman</h2>
+      </div>
+      <div class="filter-controls" role="group" aria-label="Filter pengalaman">
+        <button class="filter-button is-selected" type="button" data-filter="semua" aria-pressed="true">Semua</button>
+        <button class="filter-button" type="button" data-filter="organisasi" aria-pressed="false">Organisasi &amp; kegiatan</button>
+        <button class="filter-button" type="button" data-filter="proyek" aria-pressed="false">Proyek</button>
+      </div>
+      <div class="card-grid experience-grid">
+        <article class="info-card experience-card reveal" data-category="organisasi">
+          <span class="card-date">2020 – 2024</span><h3>Karang Taruna</h3>
+        </article>
+        <article class="info-card experience-card reveal" data-category="organisasi">
+          <span class="card-date">2022 – 2024</span><h3>MPK</h3>
+        </article>
+        <article class="info-card experience-card reveal" data-category="proyek">
+          <span class="card-date">2022 – 2023</span><h3>Double Track Desain Grafis</h3>
+        </article>
+        <article class="info-card experience-card reveal" data-category="organisasi">
+          <span class="card-date">2023 – 2024</span><h3>Panitia Tri Wulan</h3>
+        </article>
+        <article class="info-card experience-card reveal" data-category="organisasi">
+          <span class="card-date">2023 – 2024</span><h3>Panitia Class Meeting</h3>
+        </article>
+        <article class="info-card experience-card reveal" data-category="proyek">
+          <span class="card-date">2025</span><h3>Project Company Profile UKM LABBAIK</h3>
+        </article>
+        <article class="info-card experience-card reveal" data-category="organisasi">
+          <span class="card-date">2025</span><h3>Panitia Event Edu Campus</h3>
+        </article>
+        <article class="info-card experience-card reveal" data-category="proyek">
+          <span class="card-date">—</span><h3>Project Management Stok Pakan TEFA Unggas</h3>
+        </article>
+        <article class="info-card experience-card reveal" data-category="organisasi">
+          <span class="card-date">2026</span><h3>Sensus Ekonomi</h3>
+        </article>
+        <article class="info-card experience-card reveal" data-category="organisasi">
+          <span class="card-date">—</span><h3>Panitia Diklat UKMO</h3>
+        </article>
+        <article class="info-card experience-card reveal" data-category="organisasi">
+          <span class="card-date">2026</span><h3>Panitia Event Edu Campus</h3>
+        </article>
+      </div>
+    </section>
 
-    <div id="myLinks">
-      <a href="#profil">Profil</a>
-      <a href="#pendidikan">Pendidikan</a>
-      <a href="#pengalaman">Pengalaman</a>
-      <a href="#keterampilan">Keterampilan</a>
-      <a href="#bahasa">Bahasa</a>
-    </div>
+    <section class="resume-section section-anchor" id="keterampilan" aria-labelledby="skills-title">
+      <div class="section-heading">
+        <p class="eyebrow">Yang saya kuasai</p>
+        <h2 id="skills-title">Keterampilan</h2>
+      </div>
+      <div class="card-grid skills-grid">
+        <article class="info-card reveal">
+          <h3>Web</h3><p>HTML, CSS, JavaScript</p>
+        </article>
+        <article class="info-card reveal">
+          <h3>Desain UI/UX</h3><p>Figma, Canva, Penpot, Pixellab, Pic Say</p>
+        </article>
+        <article class="info-card reveal">
+          <h3>Produktivitas</h3><p>Microsoft Office &amp; Google Workspace</p>
+        </article>
+        <article class="info-card reveal">
+          <h3>Kolaborasi</h3><p>Problem solving, analitis, kerja individu atau tim, dan komunikasi efektif</p>
+        </article>
+      </div>
+    </section>
 
-    <a href="javascript:void(0);" class="icon" onclick="toggleMenu()">
-      <i class="fa fa-bars"></i>
-    </a>
-  </div>
+    <section class="resume-section section-anchor" id="bahasa" aria-labelledby="language-title">
+      <div class="section-heading">
+        <p class="eyebrow">Komunikasi</p>
+        <h2 id="language-title">Bahasa</h2>
+      </div>
+      <div class="language-list">
+        <div class="language-item reveal"><span>Bahasa Indonesia</span><span class="language-level">Aktif</span></div>
+        <div class="language-item reveal"><span>Bahasa Inggris</span><span class="language-level">Menengah</span></div>
+      </div>
+    </section>
+  </main>
 
-  <!-- Content -->
-  <div class="content">
-
-   <img src ="assets/images/fotoformal.jpeg"  alt="Foto Aditya Alif Fahresi" class="profile-image "style="width:300px;height:400px;">
-
-    <h2 id="profil">Profil</h2>
-    <p class="justify">
-      Nama saya <b>Aditya Alif Fahresi</b>, Mahasiswa aktif D4 Teknik Informatika
-      yang berdedikasi dan memiliki semangat tinggi dalam mengembangkan
-      keterampilan serta mengimplementasikan ilmu yang telah diperoleh.
-      Terbiasa bekerja dalam tim, aktif berorganisasi, dan memiliki kemampuan
-      komunikasi serta kepemimpinan yang baik.
-    </p>
-
-    <h3 id="pendidikan">Pendidikan</h3>
-    <ul>
-      <li>D4 Teknik Informatika – Politeknik Negeri Jember (2025 – Sekarang)</li>
-      <li>SMA Negeri Pakusari – Jurusan Formal (2022 – 2025)</li>
-      <li>MTSS Akbar (2019 – 2022)</li>
-    </ul>
-
-    <h3 id="pengalaman">Pengalaman Kerja / Organisasi</h3>
-    <ul>
-      <li>Karang Taruna 2020-2024</li>
-      <li>MPK Priode 2022-2024</li>
-      <li>Double Track Desain Grafis 2022-2023</li>
-      <li>Panitia Tri Wulan 2023-2024</li>
-      <li>Panitia Class Meeting 2023-2024</li>
-      <li>Projec Company Profile UKM LABBAIK 2025 </li>
-      <li>Panitia Event Edu Campus 2025</li>
-      <li>Project Management Stok Pakan TEFA Unggas</li>
-      <li>Sensus Ekonomi 2026</li>
-      <li>Panitia Diklat UKMO</li>
-      <li>Panitia Event Edu Campus 2026</li>
-      
-
-      
-      
-    </ul>
-
-    <h3 id="keterampilan">Keterampilan</h3>
-    <ul>
-      <li>HTML, CSS, JavaScript</li>
-      <li>Desain UI/UX (Figma, Canva, Penpot, Pixellab, Pic Say)</li>
-      <li>Microsoft Office & Google Workspace</li>
-      <li>Problem Solving dan Analitis</li>
-      <li>Kerja Individu atau tim dan komunikasi efektif</li>
-    </ul>
-
-    <h3 id="bahasa">Bahasa</h3>
-    <ul>
-      <li>Bahasa Indonesia (Aktif)</li>
-      <li>Bahasa Inggris (Menengah)</li>
-    </ul>
-
-  </div>
-
-  <footer>
-    <p>&copy; 2026 Curriculum Vitae</p>
+  <footer class="site-footer">
+    <p>&copy; 2026 Aditya Alif Fahresi</p>
   </footer>
-
-</div>
-
-<!-- JavaScript -->
-<script src="script/script.js"></script>
-
+  <div class="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
